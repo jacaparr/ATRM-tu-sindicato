@@ -1,6 +1,50 @@
 {
   "noticias": [
     {
+      "id": 1795993762,
+      "fecha": "2026-11-29",
+      "titulo": "Con el contrato suspendido, tu sindicato puede seguir contándote: el Supremo avala a CCOO en Telefónica - Cuestiones Laborales",
+      "resumen": "Con el contrato suspendido, tu sindicato puede seguir contándote: el Supremo avala a CCOO en Telefónica  Cuestiones Laborales",
+      "contenido": "Noticia obtenida de Cuestiones Laborales. Con el contrato suspendido, tu sindicato puede seguir contándote: el Supremo avala a CCOO en Telefónica  Cuestiones Laborales",
+      "categoria": "informacion",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVVENW1ScldRX1MxdmJkTHltUTh5aTY3TFlTbGlLQ0QybGVKcG1jUndrRTlfcmVSUUtEemRzeERDelFTOF9KX2VrWmZ2R3ZtSkhYM2ZLb2RTeTN2ekY2cllRRXNYdDFoVkoteHVXalAxaU9vc0RKcGRpeHV1Z0VGV09hSGctQld5QkJ5TkV6NmphMVV3OE83Rg?oc=5",
+      "fuente": "Cuestiones Laborales",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "id": 1795688961,
+      "fecha": "2026-11-26",
+      "titulo": "Los jóvenes trabajan 13 días más al año que antes de la reforma laboral - EL PAÍS",
+      "resumen": "Los jóvenes trabajan 13 días más al año que antes de la reforma laboral  EL PAÍS",
+      "contenido": "Noticia obtenida de EL PAÍS. Los jóvenes trabajan 13 días más al año que antes de la reforma laboral  EL PAÍS",
+      "categoria": "informacion",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS0dXeXUyZWQ4dlVEX2xIQl9VOG1DX0VWcklGaXVuVFIzSEZLOEFKNTVRTDF3VGJWcHhSY2RzRHdLS0lRXy1FdXR6MGNiMDFkYjBGWGl3RmhqN1lpUFZ4UFBuQm1lR2FoQ1d1UzMwdUhkbVNJYnJieEVNbzRwVkctX3BldWJ6R2FKanhfemZtYVlmRTBqZjA1QWRKNU5GMUpxOXpGLU8zS19iZUx6SXU0Tmg1ZlFMUdIBygFBVV95cUxQODItSW1wYW9fQlA4czl4anhqdDloY280X2VudmhHdE9jdElqT2lMSzhXUlRqMU1OcldZRHFXZm16YUFob0Jyb09XQndoNzYzLXIzUk51b0M4RWZZN1I2XzJ3QkNSUFBBd1Y4VG52RjlBNnozaGhCYXBBU3A5MTdwSDZEYVpZX09QcXN2MEtSN0hnaldULUpOdWZJa19tTE9wMURPVDkyNmlWTWhFN1ZvREljdnpEeTMyeTNUTEhaRGE1QUVnVkVKWjdR?oc=5",
+      "fuente": "EL PAÍS",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "id": 1795702529,
+      "fecha": "2026-11-26",
+      "titulo": "ELA denuncia la \"precariedad\" tras el accidente laboral grave de Zalla - ORAIN",
+      "resumen": "ELA denuncia la \"precariedad\" tras el accidente laboral grave de Zalla  ORAIN",
+      "contenido": "Noticia obtenida de ORAIN. ELA denuncia la \"precariedad\" tras el accidente laboral grave de Zalla  ORAIN",
+      "categoria": "informacion",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeVU0SUpTNWllRG14OU9LRHkzT3hFUHhfRHFKS0Yyamo2Ukt6Y3VONDhFTklWX3BlY05zWjdic1RlNWs2MnM1YVpyQXBJN0hEMThEcW1mY3FrU2N4TEs2ZmhRZUtPd25sRTB1d2ZaMjBxY182NlM5WXRxN1A0S2dhT0RWTEt6THNhdFVKaVNqd3hBNjlTRGFrVm9SRExVZTBtXzBMV0poRXg0Z29VSGRxSWR2R2VESXRJSmQzRDJnZXBkR2Nn?oc=5",
+      "fuente": "ORAIN",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "id": 1795692847,
+      "fecha": "2026-11-26",
+      "titulo": "Los trabajadores cotizan 10 días más al año que antes de la reforma laboral - La Vanguardia",
+      "resumen": "Los trabajadores cotizan 10 días más al año que antes de la reforma laboral  La Vanguardia",
+      "contenido": "Noticia obtenida de La Vanguardia. Los trabajadores cotizan 10 días más al año que antes de la reforma laboral  La Vanguardia",
+      "categoria": "informacion",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGtZMmlFa1hKQkYzZU40VWNRQzhmRTVKUW02UjJLdzQtc2dsVVd6ZU5wNUlvNWx6XzhhUkIwMU9RRmhCNkllSE1UNUxTNm1fTm5tRmY1WUlWVXVUb0VwMWNoOVhpY2tfWkdqUFh6TUZfaFFveTJCd3Vqb2FwMlBfQ3dpbVhLa3NwN19MbjlqeEFkZV9DU2pSQ1AyUXJrckcxVWNPUDZmUmhvTTZEX19TNS01TdIBuAFBVV95cUxQQ0xFMDVVa1JjZDJmR2Zvd2dObnRvY2NBYVFnYV9nUnhVRmdOVy14QzNBa2NrYU90R0hqS3VyRDNxaDhPVlE3NVp5OGxCaENlQng4dzdUQmZyLXB5TTRvOHhrX1Y3amtFbWRoa0YwbWd4UkswM1NscFAzMi1ydVdyX1hYenJ1RFk2WDFCLWtKcGlvTWNVOWxoMjlEX01YSzVRNm9hLTRHb3g5a1hya0EyWGI2TWxBLU9L?oc=5",
+      "fuente": "La Vanguardia",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "id": 1795374151,
       "fecha": "2026-11-22",
       "titulo": "Se afilia a un sindicato, pide su calendario y lo echan en seis días: su jefe defiende que acudía al puesto bajo efectos de sustancias pero la Justicia zanja que el despido es nulo por vulnerar la garantía de indemnidad - La Razón",
@@ -504,50 +548,6 @@
       "categoria": "informacion",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWjUwNnRBcVdDOVQ0VEtVVTkzekpVMDlBWlNiVUcyQkpBbFVKWjczbUhYQVNXTlRFaU93aTNfcEstS2M5T3pOWFB6eFAxZXp4LWRGTnpNQjZmZUJlVDZfd3g5R1BPNC1zblBTT192dVY4NVYwV3lPbW9hNUpGaE0zaFYwRURhNVZ2RFFqQ3IyRmlrbzBGNVo5YV9RYXE3ZUVYNER3ekJZSG8tMW41bURsY25WTHZJVkZEODQ0YTN4VGlnUTRKdVNjWjd5eG9nbGNiaVQ1RFZGOFMxYWRyTlNz?oc=5",
       "fuente": "CatalunyaPress",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "id": 1788408293,
-      "fecha": "2026-09-03",
-      "titulo": "BP contacta con el sindicato para retomar las negociaciones del convenio laboral en su refinería de EE. UU. - MarketScreener España",
-      "resumen": "BP contacta con el sindicato para retomar las negociaciones del convenio laboral en su refinería de EE. UU.  MarketScreener España",
-      "contenido": "Noticia obtenida de MarketScreener España. BP contacta con el sindicato para retomar las negociaciones del convenio laboral en su refinería de EE. UU.  MarketScreener España",
-      "categoria": "informacion",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVW1KXzl4d3BTLTRsMURsc2NxNGs5M0NTTUF3eHlKbUtDekdkc0xTcGdYTHpyVnllU1lTRGpfX1hZaUhHeldHNi05ZXVjeWtQSUVNWXVNaGxZak1DaTVxU2xRcTk2U2FqUkJ4RmZZdFRZaTMyU2lBZ2pUUnc4N2xaT1JxTzltUXg2UW01UzdSSDZiZWRfYnBFMUlqNUVvUUtySUVQTU5CYmZId3NpMUgtdkhEdzVZcjA5T2E1dTJ1TmYzTndFZ3QtOVNJTXlMWF9CSTRDN1hBU0d2dmRNNy0wRFl1b1pGS21VWUY4?oc=5",
-      "fuente": "MarketScreener España",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "id": 1788511227,
-      "fecha": "2026-09-04",
-      "titulo": "Correos afronta movilizaciones en Málaga: la precariedad laboral y la pérdida de empleo empujan a CSIF a la protesta - Andalucía Información",
-      "resumen": "Correos afronta movilizaciones en Málaga: la precariedad laboral y la pérdida de empleo empujan a CSIF a la protesta  Andalucía Información",
-      "contenido": "Noticia obtenida de Andalucía Información. Correos afronta movilizaciones en Málaga: la precariedad laboral y la pérdida de empleo empujan a CSIF a la protesta  Andalucía Información",
-      "categoria": "informacion",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOWmxUQVVreUl6Uk0xY0VTY0s2Y0x0VkI1WTlwQ2hQVl84Qnl4aVNtM1UzdXk3bmNodTJpcHdyYzVkbzVsdzJEQVpYWVZXVWM0VGhmSXg0X3otZnhoVldUcU84U0pKXzJLX2RmVzF6SG9Ra0s2dWplLS1pOEs1akprM21kdXNNSTlhUkM5OTdtREhpX3BZd21maHpjUDNLczhBYmxoM3c5QmRreHJ4bm1UcmFrVnJJZUdYWVRWdzE1aHVjRWhoSEJvb2FsaC1DNFRkN3dyTVp4bnRKZjMzSkRWX1BmRGZOVTZWR0daUzJRZ285c2NLVUdFcURoOWR0T050VElUdC1uc18yZ3NuR0Zz0gGUAkFVX3lxTE9nOVVWZlgyN1ROMVQ5dnhVLUhFQjBXczMxNUNoZUVlQlNJeUxJWUpSZnJzSk93U3d1c1lDRkpsaHcwbVBQLXlhWXBvNFNsd3pvQkZUMHIwcFhKeEUwN2s0QjkwUDY1ZjhRMmd4UnBQOWw5Yi0wY3dMWUtMTUI4eGRoZkt5WnlteVAwNkJXQmRQTDVxZDFyQ1MwMU5RUFl2TlZVS0tSN3luM05xWF9fTWxJbjVQam8zZHFfa05IQUVPRXM2Rl9PVHhfVEF3eTV2NzJxY21YbzJNM1hwazZ3WGhsS3lBdnpWaTcwcEEyQVZXbnF5UGFNcmM2bVlFeDNrY2xuUkVodDJMbjdJaUZ6UzJlWHRqLQ?oc=5",
-      "fuente": "Andalucía Información",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "id": 1788145200,
-      "fecha": "2026-08-31",
-      "titulo": "USOC inicia la vía judicial para impugnar el convenio colectivo de Urbaser - diarimes.com",
-      "resumen": "USOC inicia la vía judicial para impugnar el convenio colectivo de Urbaser  diarimes.com",
-      "contenido": "Noticia obtenida de diarimes.com. USOC inicia la vía judicial para impugnar el convenio colectivo de Urbaser  diarimes.com",
-      "categoria": "informacion",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeDAzQ3ZKbzJYNUFYVWFvaVFsbzZONGRtMU4yN3BtYWV6ZUN2aXJoNjFnMXhRdnhOZU5fR254RUg0VV9EeVZneWpRcFRXVWU3dmFydkw4NFd0enkzMHJXZGZEcXFZdWMySWVneFpiTUhqdk1OWURmVnZ3S0dDSWZ0Z1FRNEhyUnJVX29VT1BKcHFwOFFDZEpZUGRjZ0Y3ZnMwb25nVU9UZHJPYUU5QnZqei1mbw?oc=5",
-      "fuente": "diarimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "id": 1788088842,
-      "fecha": "2026-08-30",
-      "titulo": "Los sindicatos alertan de que los récords turísticos agravan la sobrecarga laboral en Baleares - Cadena SER",
-      "resumen": "Los sindicatos alertan de que los récords turísticos agravan la sobrecarga laboral en Baleares  Cadena SER",
-      "contenido": "Noticia obtenida de Cadena SER. Los sindicatos alertan de que los récords turísticos agravan la sobrecarga laboral en Baleares  Cadena SER",
-      "categoria": "informacion",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMFh0UU1KempvaW5ER1R1dmlZdnpnVF8xUDc1bWNuVDBFcnJvcFA3YnFLSkFRNTdyLTdrRzZvcjVCWmxiVkU1RHhvS08weXBmbjgzTFVKaUlrN1RZNU5Ka3hETk0wM3dnUVF4TGYwTlN6SEdzcU5pTzcxZXlyLUlkUlhsZHJEeVplbmJUeVlxYWdpb3dEREN3V19wdElVZEhtYThQWXRUOFJYa19HT2VWOU1nY1cwRWxrNEZZR3l6R0k4OFZhWEE0UTZ4UEtaaldjTXhLVFBiMmtkZ090eEdjcUNZa2d5ZDTSAfsBQVVfeXFMT3llMWdidGhIdkFrYy0wMnJGV3o3Znd5VnB4N3lBUmxSSDVvQkVlTTFFbm9LYzNNTWo2d05kS2Z3MWtDeXBqNl9uTllDcnYxRHQwR05PTXlZUkJBTHpIYzg1NTZJa005X0pUdjFibUNxVWcwUDVBaWpxTkQyeVQxa2d6NUIybjk3M1huNTUyMHJhazZOUVlDYW9OdENFX1JXVFpKWm00UV9yMjRoU29wMkRMNW83c2F1bk1ZS3k5eFpWWG9vSVBpSDdkOEg5azE0Yml3eFZkbHNURHNyMThyOWVOY1pMQVdNYXZkVW50NnVTb053ckhDVkhKVG8?oc=5",
-      "fuente": "Cadena SER",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ]

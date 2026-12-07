@@ -1,6 +1,50 @@
 {
   "noticias": [
     {
+      "id": 1796598486,
+      "fecha": "2026-12-06",
+      "titulo": "Demanda por esquirolaje: tú vas al juzgado y el sindicato, a la Audiencia Nacional - Cuestiones Laborales",
+      "resumen": "Demanda por esquirolaje: tú vas al juzgado y el sindicato, a la Audiencia Nacional  Cuestiones Laborales",
+      "contenido": "Noticia obtenida de Cuestiones Laborales. Demanda por esquirolaje: tú vas al juzgado y el sindicato, a la Audiencia Nacional  Cuestiones Laborales",
+      "categoria": "informacion",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVY4eDdUdl9VdU4xNjU3SlZYdWxsbnJMNmF4c2ZveDh1SHRaWUZidkZ2Z1I4LTdJd1NXcGVWVEthUkRBU0h5V2xSQ3EzNEFxcUtiQnV1UHFyRHdLRzNqZ2pLeEF5dWtWYmF1aHh1eUNRSEt2MjNzdlRWSDA3TlpEVFI1ZlAyTTQtSm53Y0VfWnJIaFkzeE1qM3hBTnJYaXQ0MU1IVnVB?oc=5",
+      "fuente": "Cuestiones Laborales",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "id": 1796207655,
+      "fecha": "2026-12-02",
+      "titulo": "El paro baja en noviembre en 4.234, pero el colectivo “Sin Empleo Anterior” sube un 18,8% - Sindicato USO",
+      "resumen": "El paro baja en noviembre en 4.234, pero el colectivo “Sin Empleo Anterior” sube un 18,8%  Sindicato USO",
+      "contenido": "Noticia obtenida de Sindicato USO. El paro baja en noviembre en 4.234, pero el colectivo “Sin Empleo Anterior” sube un 18,8%  Sindicato USO",
+      "categoria": "informacion",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTDVkTFZ3aUNrVzVYVXR5Q0REOTh3SWdQVk9DbWw1d1UtYWNWMGdDaG5LWEhPZkk3UmMtdDY3aG4tMmVqUlBHTFd0THlwRkp4YWVoenJNaXpiLXVZeXB6OGlUWkQ0YktIbzdhSEZxcHlWMDhTcklybWZYb0UzcnJHUmNnRE43Vm91RFlTWTlqeEplMFg3bDFRNmU2OHBlcFJTSFNPQTFHdU1ZYkNrazVjQlc3SjhGRjFndGJB?oc=5",
+      "fuente": "Sindicato USO",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "id": 1796234423,
+      "fecha": "2026-12-02",
+      "titulo": "El sindicato alemán IG Metall da luz verde a la eliminación de la semana laboral de 35 horas para los trabajadores industriales - World Socialist Web Site",
+      "resumen": "El sindicato alemán IG Metall da luz verde a la eliminación de la semana laboral de 35 horas para los trabajadores industriales  World Socialist Web S...",
+      "contenido": "Noticia obtenida de World Socialist Web Site. El sindicato alemán IG Metall da luz verde a la eliminación de la semana laboral de 35 horas para los trabajadores industriales  World Socialist Web Site",
+      "categoria": "informacion",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aRlFEN3R3T1FXa0lwQ2xDemxnMlZ6V1hRSUFiSXRXaVpQSW1SbWtxZ0FWLXFjWTVrLXBkRTFvd1RMS1BfeFB3eF9ZU3JGS3ZzakRyWW9VaE05a21ybnY2VXJ2dHY5NjJ0?oc=5",
+      "fuente": "World Socialist Web Site",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
+      "id": 1796310300,
+      "fecha": "2026-12-03",
+      "titulo": "La MLB entra en conflicto laboral: el sindicato de jugadores rechaza el tope salarial y amenaza la temporada 2027 - Diario Las Américas",
+      "resumen": "La MLB entra en conflicto laboral: el sindicato de jugadores rechaza el tope salarial y amenaza la temporada 2027  Diario Las Américas",
+      "contenido": "Noticia obtenida de Diario Las Américas. La MLB entra en conflicto laboral: el sindicato de jugadores rechaza el tope salarial y amenaza la temporada 2027  Diario Las Américas",
+      "categoria": "informacion",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWVU0SDU5Z09qYU50NjBZb3E2cC1udktic2k3QXZxNWQxdk92WVRaeTQ3cTVaR2xQS2l2NXZIekZFaTZzejJKS2Z2NmxxZEM5UWo0MFJNRmNObFpuM3BjVzlDQ0VQWDBfVU5iZXlkRThNLVkyZE9NTUdWZ3VqU2tHdXlBZDh5RktnZFNPSEtfMkRwVXZCZmdaVHcwTEhNaXJ3cC1sT1VsTHJJRU1OUEIzT3FQWkNCYWE2aDdERjgtQ0U3SGZ3N05sUFB1Ql91dVRFTHJza1dxV2VZc2VZZlBTRVg5RVdhcFVCZXVqNG5kd9IB9AFBVV95cUxQbjh6Zl9hdVF4cHBIQWZyY014UkpTeXdSOXo0N2hpY3kwTzF6dmxWTU5sRlcxVE9BbnhXQ2ZqYzNfSlBGRTV1M2pvMUxrVlFuRjA1UGdzV3l1VHg1VkZzLWE4RXhaR3l6ZnR6ZmxhNEYwT3Rvci1fVG1RXzMxemRJdjV0cl9fcXAwX3FJeWpZZXFBTFJnSndVMk9PSDZycVhsaE1tTVpEcERpVTQyRm9BQUF0LUdPLTJySkYxRTAyWVFEUkZyR0NXTjI2ZVR5enlhNTl1eHlkaUJkQVJqc0Y2MGtnZzJjM0xBSFZTTWVTNnFkV2hi?oc=5",
+      "fuente": "Diario Las Américas",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+    },
+    {
       "id": 1795993762,
       "fecha": "2026-11-29",
       "titulo": "Con el contrato suspendido, tu sindicato puede seguir contándote: el Supremo avala a CCOO en Telefónica - Cuestiones Laborales",
@@ -504,50 +548,6 @@
       "categoria": "informacion",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMjJQQzJhRFh6NXgtNDd3a3UtWUxwdl93ck9aYU42bDd3UnFuczM4VzZQMmYzTFdlNmh0UWVNYVZwNnJndUdLSjJ0cVpPdFlPM3dmYXliS0V0U2JmR1ZKaTJ0WGRTLXN2Vk83cFJvbnh3UXU0N2hjcEZEZVo4VXhVMDBTZ3ZPbDV4QlVsWlBtcm1iZ3M3T1lvdlpyaGRyVmQxdmtvb2VQbi1JNXpxbXZHcg?oc=5",
       "fuente": "Global Voices en Español",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "id": 1789214889,
-      "fecha": "2026-09-12",
-      "titulo": "El sindicato de enfermería pide más plantilla a la Conselleria de Sanitat para aplicar la jornada laboral de 35 horas - Cadena SER",
-      "resumen": "El sindicato de enfermería pide más plantilla a la Conselleria de Sanitat para aplicar la jornada laboral de 35 horas  Cadena SER",
-      "contenido": "Noticia obtenida de Cadena SER. El sindicato de enfermería pide más plantilla a la Conselleria de Sanitat para aplicar la jornada laboral de 35 horas  Cadena SER",
-      "categoria": "informacion",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcVc4ZFJsT2FYbTQtV3pkZnQ0bFVBT2NMQnV5aXE0MEtrc0Vpd01VRFk5NS1TXzhYRFZ2THREQXVvOWNvOE9UTUlHRWQ2bTMxcXFXVVVvQ09Xa0hjZmFacnozakg1WFlNX1Z1RzYtZ2NFWW5vVlBSMEpyQlE0VzI4Yi04aWFNVTdFcmZ6VWhQX1BlbnY5WFR4RC1GSXByV29RWlJIZVhKZzRybHV4bHVKenlrTjVfZzJIcXFBeWFReXdFYkg0ZFdYYV9MTmJtbTV3QWlyOG16dlBGOUo4YmU2bHZaUTBqOHMyVTlfTFZqX1I1ZjZidC1odkcxSFVtbEpyazZTMzRwYUdwWFJOTHBpNHRJNlhuQdIBqgJBVV95cUxPSXpaSEhxWEJ5SjBJVGRWbG92VmY4NW5SOExac0lXTE9CU2Y2dTdpcDdMdXlyM1FzUjFnVmpCY0xUa2JHSjBIX3UxZTdmcFE5OEJsdHZLWEJoSTZJRk52bnJMNHZ4QzAweTBRUnpIdk13NVFmUzBublM1ZzYwb0Nrc3c3dzFHTjNIRUFqOUxxRmNMaVZnZDNRcXRmSXhGWUhNc1daLU9kZUF4a01xOFE3ZGxDVm1wZU9vcUV4ME9KbDV4eFp0empOdEtwUDNjbndHMnVBS2o1M095SklhT3VZNWtxWFNkOUV5N1RyV09WRC1OTC1fSkRRX2dveFNFRDI4RTJVXzFpM0I5VGtRbG5IQV9qSjFPOHFjQ0tQLWZzejRhdmFEa2NPS213?oc=5",
-      "fuente": "Cadena SER",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "id": 1789128928,
-      "fecha": "2026-09-11",
-      "titulo": "El sindicato médico extremeño respalda la huelga indefinida y denuncia el exceso de jornada de los facultativos: \"Son horas fantasma\" - El Periódico Extremadura",
-      "resumen": "El sindicato médico extremeño respalda la huelga indefinida y denuncia el exceso de jornada de los facultativos: \"Son horas fantasma\"  El Periódico Ex...",
-      "contenido": "Noticia obtenida de El Periódico Extremadura. El sindicato médico extremeño respalda la huelga indefinida y denuncia el exceso de jornada de los facultativos: \"Son horas fantasma\"  El Periódico Extremadura",
-      "categoria": "informacion",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbDRxLTI1b2xyY3FBbWk4T0luTk5jWHNWLUpnRnpVNEFJNWJ2TVRqdUROS0dsQnBCMUZvWW9yaDFxWG9zWDAtcTVlTEw4bkRnaXdYVlFHVGpXWTdfRXZCcUZfVGotX1lWb2hCVVdWczEycHZadnNWSlFkcWs5RWpiUWNMVHNUQWtKcHZKZTRWeUl2VElqS3N4Ym9VZDJQYi1zSVdqS0twRklVaE9TbTdpM2VoTWdMY2lTX2xyMtIBwgFBVV95cUxPcENmWFR0S2dYQ0UyOXhCU0N6eTh5WEpPelNmNTFrOUlfZXowMFlHcUt0QlhQc29RcFUtR1FGVVdOSVFxS2libU1UekU2TUtQbTZ1MlhzNTNNWndQOEQ2NE9WOGlURjlPYzlWbXRtWl9TV2lBWk1ZMi02cng4V2R5b3R1NnRKbVBLc3hOenNJQ1NlUVlSbGRGV2hRajFENGhHclo2VmRyZVlfcW9RSWdNZE4xNVFJRThkU3haUVdKQlloQQ?oc=5",
-      "fuente": "El Periódico Extremadura",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "id": 1788351372,
-      "fecha": "2026-09-02",
-      "titulo": "El sindicato de enfermería pide la comparecencia de la gerente de Son Espases por presunto acoso laboral - Diario de Mallorca",
-      "resumen": "El sindicato de enfermería pide la comparecencia de la gerente de Son Espases por presunto acoso laboral  Diario de Mallorca",
-      "contenido": "Noticia obtenida de Diario de Mallorca. El sindicato de enfermería pide la comparecencia de la gerente de Son Espases por presunto acoso laboral  Diario de Mallorca",
-      "categoria": "informacion",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZmxYVGxXVDhNZ1lSdnpHRnVZWnB3LTdkWmJtZnBxb3U1WUlNWDVCMVoyb1JtUkJyWm1IZDZSZUFURjZYeVJqci1jczhYdE95V2hBTVg4VWxSSUtFc3FNc2RVTHEybU9MUURFSG1uZ29xQ04zTHZLbGY4NDdmdlRCTU01YU5OVnlZWE5vTV9peFNVeTBPcDNNRDlFMmxfSEx6cXhBUW04QTdQNXNwVVNvUi1McGPSAboBQVVfeXFMTkRNRzNRT2JRNGMxRnN5VUQ4QmpnTUtxdGZMQWR1SG1xMVA1Qk5vcDhKNS1ZamRHTXFfSXc0a1c2Vmh2T1BCQnhPNTd1eUJ1UWYzYXgweHZDc0lGYngybF80YWU5US1HMTlBczVlQ2lkUFY0Unhfbk9zV1RRcEgtUkwyckFOOWpIeWsyTFBlOGNGdGhkWnM1RVJtTy00bEtjZVpMNXNrekVHX3JSYlhUMXBZUDd5QjVINHdB?oc=5",
-      "fuente": "Diario de Mallorca",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-    },
-    {
-      "id": 1788613200,
-      "fecha": "2026-09-05",
-      "titulo": "UGT Catalunya alerta del \"agotamiento\" de un modelo laboral basado en precariedad y temporalidad - CatalunyaPress",
-      "resumen": "UGT Catalunya alerta del \"agotamiento\" de un modelo laboral basado en precariedad y temporalidad  CatalunyaPress",
-      "contenido": "Noticia obtenida de CatalunyaPress. UGT Catalunya alerta del \"agotamiento\" de un modelo laboral basado en precariedad y temporalidad  CatalunyaPress",
-      "categoria": "informacion",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWjUwNnRBcVdDOVQ0VEtVVTkzekpVMDlBWlNiVUcyQkpBbFVKWjczbUhYQVNXTlRFaU93aTNfcEstS2M5T3pOWFB6eFAxZXp4LWRGTnpNQjZmZUJlVDZfd3g5R1BPNC1zblBTT192dVY4NVYwV3lPbW9hNUpGaE0zaFYwRURhNVZ2RFFqQ3IyRmlrbzBGNVo5YV9RYXE3ZUVYNER3ekJZSG8tMW41bURsY25WTHZJVkZEODQ0YTN4VGlnUTRKdVNjWjd5eG9nbGNiaVQ1RFZGOFMxYWRyTlNz?oc=5",
-      "fuente": "CatalunyaPress",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
     }
   ]
